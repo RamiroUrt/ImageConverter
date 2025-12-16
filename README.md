@@ -2,7 +2,8 @@
 
 # 🖼️ Image Converter - Python
 
-banner.png
+![Banner del proyecto](banner.png)
+
 
 Un convertidor de imágenes desarrollado en **Python** utilizando la librería **Pillow (PIL)**.  
 Permite convertir una imagen individual o múltiples imágenes dentro de una carpeta a distintos formatos populares.
